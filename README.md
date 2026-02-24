@@ -1,2 +1,4 @@
 # sptrans-tg-bot
-Bot de Telegram para obter informações básicas sobre linha e carros via Telegram
+
+Este bot é uma implantação básica de algumas API's da SPTrans. Lista horários 
+de partida das linhas e fornece a posição de carros. Trabalho em progresso. 
